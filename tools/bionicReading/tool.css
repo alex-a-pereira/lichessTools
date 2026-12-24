@@ -1,0 +1,7 @@
+body.lichessTools .lichessTools-bionicReading:is([data-style="bold"], [data-style="both"]) > span {
+  font-weight: bolder;
+}
+
+body.lichessTools .lichessTools-bionicReading:is([data-style="underline"], [data-style="both"]) > span {
+  text-decoration-line: underline;
+}
